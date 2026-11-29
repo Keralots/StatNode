@@ -241,6 +241,11 @@ body::before {
   box-shadow: 0 0 0 4px rgba(192, 125, 16, 0.14);
 }
 
+/* Always-visible variant: project on hold notice. */
+.browser-callout.hold-callout { display: flex; margin-bottom: 28px; }
+.hold-callout .pulse { background: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
+.hold-callout a { color: var(--accent-d); font-weight: 500; }
+
 /* ────────── panels ────────── */
 
 .panel { border-top: 1px solid var(--line); padding: 38px 0; }
