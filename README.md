@@ -1,5 +1,16 @@
 # StatNode
 
+> [!NOTE]
+> **Project on hold.** StatNode will not be updated for a while. I am focusing
+> on my other projects and cannot keep all of them moving at once. I may come
+> back to it at some point, but there is no timeline. The existing releases stay
+> available and keep working as they are.
+>
+> The direct continuation of this work is
+> **[TouchDeck](https://github.com/Keralots/TouchDeck)**, a touch control deck
+> (Home Assistant tiles, live PC stats, web portal setup) that grew out of this
+> project but targets different boards.
+
 Live PC sensor monitor for small ESP32 color displays. A companion app on your
 PC streams sensor readings (CPU, GPU, RAM, temps, fans, power, ...) over the
 LAN; the device renders them on a small color panel with selectable "faces", a
